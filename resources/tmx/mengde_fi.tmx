@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.11.0" orientation="orthogonal" renderorder="right-down" width="45" height="50" tilewidth="32" tileheight="32" infinite="0" nextlayerid="11" nextobjectid="34">
+ <imagelayer id="2" name="Image Layer 1">
+  <image source="mengde.png" width="1387" height="1596"/>
+ </imagelayer>
+ <objectgroup id="3" name="障碍物">
+  <object id="1" x="-4.33286" y="1.38857" width="5.33286" height="1551.08"/>
+  <object id="2" x="-0.5" y="1550" width="1415.17" height="5.5"/>
+  <object id="3" x="1410.67" y="4" width="5.33333" height="1550.67"/>
+  <object id="4" x="-2.66667" y="-2.66667" width="1414.67" height="6.66667"/>
+  <object id="5" x="326" y="222.667" width="1.33333"/>
+  <object id="6" x="302.333" y="237.667" width="118.667" height="48.6667"/>
+  <object id="7" x="270" y="630.667" width="84.6667" height="42.6667"/>
+  <object id="8" x="818" y="579" width="49" height="37"/>
+  <object id="9" x="643" y="378.667" width="24" height="13"/>
+  <object id="10" x="458" y="865" width="52" height="37"/>
+  <object id="11" x="453" y="974" width="50" height="28"/>
+  <object id="12" x="576" y="971" width="55" height="41"/>
+  <object id="13" x="737" y="967" width="88" height="45"/>
+  <object id="14" x="652.167" y="803.583" width="65.5" height="61"/>
+  <object id="18" x="836.667" y="747.667">
+   <point/>
+  </object>
+  <object id="19" x="337.333" y="518" width="17.6667" height="14.6667"/>
+  <object id="24" x="275" y="502.5" width="16.5" height="10.5"/>
+  <object id="25" x="325.5" y="466.5" width="18" height="10"/>
+  <object id="27" x="375" y="466" width="17" height="14"/>
+  <object id="28" x="421.5" y="509" width="18" height="13"/>
+  <object id="33" x="630" y="624.5" width="30.5" height="28"/>
+ </objectgroup>
+ <objectgroup id="5" name="木桩人">
+  <object id="16" x="346.667" y="528">
+   <point/>
+  </object>
+ </objectgroup>
+ <objectgroup id="6" name="喷泉">
+  <object id="17" x="683.5" y="836.75">
+   <point/>
+  </object>
+ </objectgroup>
+ <objectgroup id="9" name="木桩">
+  <object id="20" x="385" y="477.5">
+   <point/>
+  </object>
+  <object id="21" x="430.5" y="519">
+   <point/>
+  </object>
+  <object id="22" x="334.5" y="474.5">
+   <point/>
+  </object>
+  <object id="23" x="283.5" y="510">
+   <point/>
+  </object>
+ </objectgroup>
+ <objectgroup id="10" name="宝箱">
+  <object id="29" x="225.333" y="386">
+   <point/>
+  </object>
+  <object id="30" x="213.333" y="366.667" width="27.3333" height="31.3333"/>
+  <object id="31" x="228" y="385.333" height="1.33333"/>
+  <object id="32" x="644" y="641.333">
+   <point/>
+  </object>
+ </objectgroup>
+</map>

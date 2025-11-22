@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.11.0" orientation="orthogonal" renderorder="right-down" width="200" height="200" tilewidth="32" tileheight="32" infinite="0" nextlayerid="35" nextobjectid="11">
+ <objectgroup id="16" name="喷泉">
+  <object id="1" x="3008.67" y="2496.33" width="63.3333" height="63.6667"/>
+ </objectgroup>
+ <objectgroup id="28" name="障碍物">
+  <object id="3" x="3097.5" y="2646.5" width="83" height="59.5"/>
+  <object id="4" x="3120" y="2675" width="6.5" height="1"/>
+  <object id="5" x="2929" y="2643.5" width="64" height="62.5"/>
+  <object id="6" x="3009.5" y="2497.5" width="63" height="63"/>
+  <object id="7" x="3092" y="2744" width="24" height="20"/>
+  <object id="9" x="2809" y="2556" width="56" height="37"/>
+  <object id="10" x="2806" y="2658" width="56" height="33"/>
+ </objectgroup>
+ <imagelayer id="34" name="Image Layer 1">
+  <image source="mengde.png" width="6400" height="6400"/>
+ </imagelayer>
+</map>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.11.0" orientation="orthogonal" renderorder="right-down" width="60" height="40" tilewidth="32" tileheight="32" infinite="0" nextlayerid="5" nextobjectid="2">
+ <layer id="1" name="Tile Layer 1" width="60" height="40">
+  <data encoding="base64" compression="zlib">
+   eJztwTEBAAAAwqD1T20Hb6AAAAAAAAAAAAB4DCWAAAE=
+  </data>
+ </layer>
+ <imagelayer id="3" name="Image Layer 1">
+  <image source="../新建文件夹 (2)/resources/tmx/tunnel_map.png" width="2800" height="1240"/>
+ </imagelayer>
+ <objectgroup id="4" name="Object Layer 1">
+  <object id="1" x="-0.666667" y="874.667" width="222.667" height="30"/>
+ </objectgroup>
+</map>

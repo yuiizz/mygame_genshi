@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.11.0" orientation="orthogonal" renderorder="right-down" width="60" height="40" tilewidth="32" tileheight="32" infinite="0" nextlayerid="8" nextobjectid="8">
+ <tileset firstgid="1" source="../tmx/璃月野外草地.tsx"/>
+ <tileset firstgid="17" source="../tmx/璃月树.tsx"/>
+ <tileset firstgid="43" source="../tmx/璃月城内-草地.tsx"/>
+ <tileset firstgid="70" source="../tmx/璃月树.tsx"/>
+ <layer id="5" name="base color" width="60" height="40">
+  <data encoding="base64" compression="zlib">
+   eJztw0ENAAAMA6EzVf/WpmF/SFg1VVVVVVVVVVVV3w+RdvDw
+  </data>
+ </layer>
+ <objectgroup id="7" name="air wall">
+  <object id="1" x="-6" y="-8" width="1924" height="16"/>
+  <object id="2" x="1902" y="-8" width="12" height="1288"/>
+  <object id="3" x="2" y="1268" width="1916" height="10"/>
+  <object id="4" x="0" y="-8" width="4" height="1286"/>
+  <object id="6" x="-186" y="488"/>
+ </objectgroup>
+ <layer id="6" name="grass tree" width="60" height="40">
+  <data encoding="base64" compression="zlib">
+   eJztmMkOwiAQhknjwSVq3C6auF30Sdxv7u//Iv5Jb61YKjADZL7kOxHKzzAlTZX6n8xiboi43k9q9RHKyBmbQ12rNuxoxgZwSJiFgh7sa8bmcEGYJTVSeM+ncMYdwgO6s9nALWUQYlLoScEtDe4AntD1epM0RZlirhEcwwlDFg6WcAXXzDk4MbmH5a6uxwEe4Qme4cXDGtRn8mu9O3zAJ3zBd425vqlaW3pb4ED6zqwGLZX/C3H5zJDpqvxfiCB8Q9ffsfd9DNh+S+zg3lGWGLjCG3cIoZIQ744QMwlpkam4+iyGvKHnK2Jb09j2Kwiu+AAHgwaN
+  </data>
+ </layer>
+</map>
